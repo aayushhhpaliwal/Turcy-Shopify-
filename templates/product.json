@@ -190,16 +190,6 @@
         "padding_bottom": 12
       }
     },
-    "custom_liquid_pJnLF9": {
-      "type": "custom-liquid",
-      "name": "t:sections.custom-liquid.presets.name",
-      "settings": {
-        "custom_liquid": "{% assign aplus = product.metafields.custom.a_plus_images.value %}\n{% if aplus != blank %}\n  <div class=\"aplus-content\" style=\"max-width:1200px;margin:40px auto;padding:0 16px;\">\n    {% for img in aplus %}\n      <img src=\"{{ img | image_url: width: 1500 }}\"\n           alt=\"{{ product.title | escape }} A+ content {{ forloop.index }}\"\n           loading=\"lazy\"\n           style=\"width:100%;height:auto;display:block;margin-bottom:12px;\">\n    {% endfor %}\n  </div>\n{% endif %}",
-        "color_scheme": "",
-        "padding_top": 40,
-        "padding_bottom": 52
-      }
-    },
     "related-products": {
       "type": "related-products",
       "custom_css": [
@@ -240,13 +230,23 @@
       "settings": {
         "include_margins": true
       }
+    },
+    "custom_liquid_pJnLF9": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "{% assign aplus = product.metafields.custom.a_plus_images.value %}\n{% if aplus != blank %}\n  <div class=\"aplus-content\" style=\"max-width:1200px;margin:40px auto;padding:0 16px;\">\n    {% for img in aplus %}\n      <img src=\"{{ img | image_url: width: 1500 }}\"\n           alt=\"{{ product.title | escape }} A+ content {{ forloop.index }}\"\n           loading=\"lazy\"\n           style=\"width:100%;height:auto;display:block;margin-bottom:12px;\">\n    {% endfor %}\n  </div>\n{% endif %}",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
     }
   },
   "order": [
     "breadcrumb_zCN6Tn",
     "main",
-    "custom_liquid_pJnLF9",
     "related-products",
-    "1777984343d8c7ff81"
+    "1777984343d8c7ff81",
+    "custom_liquid_pJnLF9"
   ]
 }
