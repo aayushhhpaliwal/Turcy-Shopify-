@@ -235,7 +235,7 @@
       "type": "custom-liquid",
       "name": "t:sections.custom-liquid.presets.name",
       "settings": {
-        "custom_liquid": "{% assign aplus = product.metafields.custom.a_plus_images.value %}\n{% if aplus != blank %}\n  <div class=\"aplus-content\" style=\"max-width:1200px;margin:40px auto;padding:0 16px;\">\n    {% for img in aplus %}\n      <img src=\"{{ img | image_url: width: 1500 }}\"\n           alt=\"{{ product.title | escape }} A+ content {{ forloop.index }}\"\n           loading=\"lazy\"\n           style=\"width:100%;height:auto;display:block;margin-bottom:12px;\">\n    {% endfor %}\n  </div>\n{% endif %}",
+        "custom_liquid": "{% assign aplus = product.metafields.custom.a_plus_images.value %}\n{% assign aplus_text = product.metafields.custom.a_plus_content.value %}\n\n{% if aplus != blank or aplus_text != blank %}\n  <div class=\"aplus-content\" style=\"max-width:1200px;margin:40px auto;padding:0 16px;\">\n\n    {% if aplus_text != blank %}\n      <div class=\"aplus-text\" style=\"margin-bottom:24px;font-size:16px;line-height:1.7;\">\n        {{ aplus_text | escape | newline_to_br }}\n      </div>\n    {% endif %}\n\n    {% for img in aplus %}\n      <img src=\"{{ img | image_url: width: 1500 }}\"\n           alt=\"{{ product.title | escape }} A+ content {{ forloop.index }}\"\n           loading=\"lazy\"\n           style=\"width:100%;height:auto;display:block;margin-bottom:12px;\">\n    {% endfor %}\n\n  </div>\n{% endif %}",
         "color_scheme": "",
         "padding_top": 40,
         "padding_bottom": 52
