@@ -15,7 +15,7 @@
         "image_slide_XmYrNd": {
           "type": "image_slide",
           "settings": {
-            "image": "shopify://shop_images/turcy.png",
+            "image": "shopify://shop_images/banner_redesign.jpg",
             "mob_image": "shopify://shop_images/turcy_mobile.png",
             "heading": "",
             "subheading": "",
@@ -618,7 +618,7 @@
         "image_slide_C6j6T4": {
           "type": "image_slide",
           "settings": {
-            "image": "shopify://shop_images/Slides-image.png",
+            "image": "shopify://shop_images/2_banner.jpg",
             "mob_image": "shopify://shop_images/Turcy_2.png",
             "heading": "",
             "subheading": "",
