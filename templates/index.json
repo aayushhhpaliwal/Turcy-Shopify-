@@ -618,7 +618,7 @@
         "image_slide_C6j6T4": {
           "type": "image_slide",
           "settings": {
-            "image": "shopify://shop_images/2_banner.jpg",
+            "image": "shopify://shop_images/banner.jpg",
             "mob_image": "shopify://shop_images/Turcy_2.png",
             "heading": "",
             "subheading": "",
