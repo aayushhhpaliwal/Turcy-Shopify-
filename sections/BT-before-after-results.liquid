@@ -111,120 +111,12 @@
             data-category="{{ block.settings.category }}"
             {{ block.shopify_attributes }}
           >
-            <div
-              class="bar-card__comparison"
-              data-before-after
-              style="--bar-position: {{ block.settings.initial_slider_position }}%;"
-            >
-              <div class="bar-card__comparison-image bar-card__comparison-image--after">
-                {% if block.settings.after_image != blank %}
-                  {{
-                    block.settings.after_image
-                    | image_url: width: 1200
-                    | image_tag:
-                      loading: 'lazy',
-                      widths: '360, 540, 720, 900, 1200',
-                      sizes: '(min-width: 990px) 32vw, 88vw',
-                      alt: block.settings.after_alt
-                  }}
-                {% else %}
-                  {{ 'image' | placeholder_svg_tag: 'bar-card__placeholder' }}
-                {% endif %}
-              </div>
 
-              <div class="bar-card__comparison-image bar-card__comparison-image--before">
-                {% if block.settings.before_image != blank %}
-                  {{
-                    block.settings.before_image
-                    | image_url: width: 1200
-                    | image_tag:
-                      loading: 'lazy',
-                      widths: '360, 540, 720, 900, 1200',
-                      sizes: '(min-width: 990px) 32vw, 88vw',
-                      alt: block.settings.before_alt
-                  }}
-                {% else %}
-                  {{ 'image' | placeholder_svg_tag: 'bar-card__placeholder' }}
-                {% endif %}
-              </div>
-
-              <span class="bar-card__label bar-card__label--before">{{ section.settings.before_label }}</span>
-              <span class="bar-card__label bar-card__label--after">{{ section.settings.after_label }}</span>
-
-              <div class="bar-card__comparison-line" aria-hidden="true">
-                <span class="bar-card__comparison-handle">
-                  <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
-                    <path d="M12 9 5 16l7 7M20 9l7 7-7 7" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
-                  </svg>
-                </span>
-              </div>
-
-              <input
-                class="bar-card__comparison-range"
-                type="range"
-                min="0"
-                max="100"
-                step="1"
-                value="{{ block.settings.initial_slider_position }}"
-                aria-label="Move slider to compare before and after images"
-                data-before-after-range
-              >
+          {%- if block.settings.reel != blank -%}
+            <div class="journey-reel">
+              {{ block.settings.reel | video_tag: autoplay: true, loop: true, muted: true, playsinline: true, controls: true, preload: 'metadata' }}
             </div>
-
-            <div class="bar-card__content">
-              {% if block.settings.customer_name != blank %}
-                <h3 class="bar-card__title">
-                  {{ block.settings.customer_name }}{{ section.settings.journey_suffix }}
-                </h3>
-              {% endif %}
-
-              <div class="bar-card__divider" aria-hidden="true"></div>
-
-              {% if block.settings.skin_goal != blank %}
-                <div class="bar-card__meta">
-                  <span>{{ section.settings.skin_goal_label }}</span>
-                  <strong>{{ block.settings.skin_goal }}</strong>
-                </div>
-                <div class="bar-card__divider" aria-hidden="true"></div>
-              {% endif %}
-
-              {% if selected_product != blank and block.settings.show_product_image %}
-                <div class="bar-card__product">
-                  <a
-                    class="bar-card__product-image-link"
-                    href="{{ selected_product.url }}"
-                    aria-label="{{ selected_product.title | escape }}"
-                  >
-                    {% if selected_product_image != blank %}
-                      {{
-                        selected_product_image
-                        | image_url: width: 500
-                        | image_tag:
-                          class: 'bar-card__product-image',
-                          loading: 'lazy',
-                          widths: '120, 180, 240, 360, 500',
-                          sizes: '120px',
-                          alt: selected_product_image.alt | default: selected_product.title
-                      }}
-                    {% else %}
-                      {{ 'product-1' | placeholder_svg_tag: 'bar-card__product-image bar-card__product-placeholder' }}
-                    {% endif %}
-                  </a>
-                </div>
-              {% endif %}
-
-              {% if block.settings.show_button and card_link != blank %}
-                <a
-                  class="bar-card__button"
-                  href="{{ card_link }}"
-                  {% if block.settings.open_in_new_tab %}
-                    target="_blank" rel="noopener"
-                  {% endif %}
-                >
-                  {{ block.settings.button_label }}
-                </a>
-              {% endif %}
-            </div>
+          {%- endif -%}
           </article>
         {% endfor %}
         </div>
@@ -977,7 +869,10 @@
     });
   })();
 </script>
-
+<style>
+  .journey-reel { width: 100%; aspect-ratio: 9 / 16; overflow: hidden; border-radius: inherit; background: #000; }
+  .journey-reel video { display: block; width: 100%; height: 100%; object-fit: cover; }
+</style>
 {% schema %}
 {
   "name": "Before & after results",
@@ -1316,6 +1211,11 @@
       "type": "result",
       "name": "Customer result",
       "settings": [
+        {
+           "type": "video", 
+           "id": "reel", 
+           "label": "Customer reel (9:16 video)"
+        },
         {
           "type": "select",
           "id": "category",
