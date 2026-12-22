@@ -676,6 +676,25 @@
     "bt_before_after_results_JjPdwJ": {
       "type": "BT-before-after-results",
       "blocks": {
+        "result_z9GeFp": {
+          "type": "result",
+          "settings": {
+            "reel": "shopify://files/videos/2.mp4",
+            "category": "acne",
+            "before_alt": "Before using the product",
+            "after_alt": "After using the product",
+            "initial_slider_position": 50,
+            "customer_name": "Customer",
+            "skin_goal": "Improve skin texture",
+            "duration": "3 Months",
+            "product": "",
+            "show_product_image": true,
+            "button_link": "",
+            "show_button": true,
+            "button_label": "Shop Now",
+            "open_in_new_tab": false
+          }
+        },
         "result_EbPw3n": {
           "type": "result",
           "settings": {
@@ -777,6 +796,7 @@
         }
       },
       "block_order": [
+        "result_z9GeFp",
         "result_EbPw3n",
         "result_jiKDFr",
         "result_wFT7XR",
