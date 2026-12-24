@@ -1062,6 +1062,14 @@
     "for_every_you_carousel_3aiGQ7": {
       "type": "for-every-you-carousel",
       "blocks": {
+        "slide_fbQ7A9": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/TUCRY-1.jpg",
+            "title": "Why Kojic Acid?",
+            "link": ""
+          }
+        },
         "slide_qkCKPJ": {
           "type": "slide",
           "settings": {
@@ -1096,6 +1104,7 @@
         }
       },
       "block_order": [
+        "slide_fbQ7A9",
         "slide_qkCKPJ",
         "slide_Yf9M6d",
         "slide_F3ttGk",
