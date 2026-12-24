@@ -99,7 +99,7 @@
         "collapsible_tab_GR983k": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "DESCRIPTION",
+            "heading": "𝐃𝐄𝐒𝐂𝐑𝐈𝐏𝐓𝐈𝐎𝐍",
             "icon": "none",
             "content": "{{ product.description }}",
             "page": ""
@@ -108,7 +108,7 @@
         "collapsible_tab_YrPPxF": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "SHIPPING & RETURN",
+            "heading": "𝐒𝐇𝐈𝐏𝐏𝐈𝐍𝐆 & 𝐑𝐄𝐓𝐔𝐑𝐍",
             "icon": "none",
             "content": "<p>Domestic Shipping: We offer flat-rate shipping across India.<br/>Standard Shipping: Delivery within 5-7 business days.<br/>Free Shipping: We offer Free Standard Shipping on all orders above ₹999.<br/>(Please note: Delivery timelines are estimates provided by our courier partners and are not guaranteed.)</p>",
             "page": ""
