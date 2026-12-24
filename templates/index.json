@@ -828,7 +828,7 @@
         "heading": "&nbsp;<strong>T H E &nbsp;B E A U T Y &nbsp;S H O W C A S E&nbsp;</strong>",
         "subheading": "𝘌𝘹𝘱𝘦𝘳𝘪𝘦𝘯𝘤𝘦 𝘣𝘦𝘢𝘶𝘵𝘺 𝘵𝘩𝘳𝘰𝘶𝘨𝘩 𝘦𝘷𝘦𝘳𝘺 𝘥𝘦𝘵𝘢𝘪𝘭.",
         "show_filters": false,
-        "show_result_count": true,
+        "show_result_count": false,
         "all_label": "",
         "anti_aging_label": "",
         "acne_label": "Acne",
