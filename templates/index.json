@@ -952,6 +952,7 @@
     },
     "featured_collection_CXxJxB": {
       "type": "featured-collection",
+      "disabled": true,
       "custom_css": [
         "@media screen and (min-width: 990px) {.page-width-desktop {max-width: var(--page-width); padding: 0 1rem; }}",
         "h2.title.inline-richtext.h1 {font-size: 32px;}",
