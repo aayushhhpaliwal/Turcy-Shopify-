@@ -1660,29 +1660,19 @@
         "mobile_padding_bottom": 32
       }
     },
-    "1798523805a67fbb31": {
+    "1798527416aaecaa81": {
       "type": "apps",
       "blocks": {
-        "ag_product_reviews_app_block_all_review_3qiCeb": {
-          "type": "shopify://apps/ag-product-reviews/blocks/app-block-all-review/c4e1e9ca-4d46-4e76-bc39-7e42417cb327",
+        "ag_product_reviews_app_carousel_review_list_XHRFrd": {
+          "type": "shopify://apps/ag-product-reviews/blocks/app-carousel-review-list/c4e1e9ca-4d46-4e76-bc39-7e42417cb327",
           "settings": {
-            "air_allReviewsBlock_heading": "All reviews page",
-            "air_allReviewsBlock_useSimpleSummary": false,
-            "air_allReviewsBlock_maxReview": 20,
-            "air_allReviewsBlock_summaryBgColor": "#f8f8f8",
-            "air_allReviewsBlock_bgColor": "#ffffff",
-            "air_allReviewsBlock_onlyMedia": false,
-            "air_allReviewsBlock_mediaFirst": false,
-            "air_allReviewsBlock_onlyPositive": false,
-            "air_allReviewsBlock_hideProductThumbnails": false,
-            "air_allReviewsBlock_selectedProduct": []
+            "air_carouselreviews_carouselHeading": "See what our customers said"
           }
         }
       },
       "block_order": [
-        "ag_product_reviews_app_block_all_review_3qiCeb"
+        "ag_product_reviews_app_carousel_review_list_XHRFrd"
       ],
-      "disabled": true,
       "settings": {
         "include_margins": true
       }
@@ -1712,6 +1702,6 @@
     "1788168617f13462e1",
     "turcy_premium_faq_PnG7q6",
     "available_on_P7xQCx",
-    "1798523805a67fbb31"
+    "1798527416aaecaa81"
   ]
 }
