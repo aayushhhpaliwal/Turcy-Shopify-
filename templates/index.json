@@ -1167,6 +1167,35 @@
         "padding_bottom_mobile": 28
       }
     },
+    "1798523792eb35a6ea": {
+      "type": "apps",
+      "blocks": {
+        "reelfy_videos_reelfy_section_yUPCPC": {
+          "type": "shopify://apps/reelfy-videos/blocks/reelfy-section/4022ffb0-05c3-4ef3-a409-6df51f4b1b3f",
+          "settings": {
+            "gallery_id": 10027904,
+            "title": "Watch & Buy",
+            "subtitle": "",
+            "heading_size": "1",
+            "heading_align": "left",
+            "heading_color": "",
+            "desc_style": "subtitle",
+            "desc_color": "",
+            "custom_class": "",
+            "background_color": "",
+            "padding_top": 36,
+            "padding_bottom": 36,
+            "padding_left_right": 0
+          }
+        }
+      },
+      "block_order": [
+        "reelfy_videos_reelfy_section_yUPCPC"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
     "new_apart_XPcT3d": {
       "type": "new-apart",
       "blocks": {
@@ -1629,35 +1658,6 @@
         "mobile_padding_top": 32,
         "mobile_padding_bottom": 32
       }
-    },
-    "1798523792eb35a6ea": {
-      "type": "apps",
-      "blocks": {
-        "reelfy_videos_reelfy_section_yUPCPC": {
-          "type": "shopify://apps/reelfy-videos/blocks/reelfy-section/4022ffb0-05c3-4ef3-a409-6df51f4b1b3f",
-          "settings": {
-            "gallery_id": 10027904,
-            "title": "",
-            "subtitle": "",
-            "heading_size": "1",
-            "heading_align": "left",
-            "heading_color": "",
-            "desc_style": "subtitle",
-            "desc_color": "",
-            "custom_class": "",
-            "background_color": "",
-            "padding_top": 36,
-            "padding_bottom": 36,
-            "padding_left_right": 0
-          }
-        }
-      },
-      "block_order": [
-        "reelfy_videos_reelfy_section_yUPCPC"
-      ],
-      "settings": {
-        "include_margins": true
-      }
     }
   },
   "order": [
@@ -1676,13 +1676,13 @@
     "featured_collection_CXxJxB",
     "turcy_ingredients_HceJQz",
     "for_every_you_carousel_3aiGQ7",
+    "1798523792eb35a6ea",
     "new_apart_XPcT3d",
     "sh_image_with_text_ARHLDD",
     "17797033528d6814a0",
     "bt_testimonial_VH3yTt",
     "1788168617f13462e1",
     "turcy_premium_faq_PnG7q6",
-    "available_on_P7xQCx",
-    "1798523792eb35a6ea"
+    "available_on_P7xQCx"
   ]
 }
