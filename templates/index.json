@@ -486,8 +486,8 @@
         "skin_type_XxN4pi": {
           "type": "skin_type",
           "settings": {
-            "image": "shopify://shop_images/1_6df3ff35-b637-4b6e-82ff-38522b3509bf.png",
-            "title": "Normal",
+            "image": "shopify://shop_images/brightening-serum-skincare-cartoon-illustration-vector.jpg",
+            "title": "Serum",
             "collection": "",
             "link": "",
             "open_new_tab": false
@@ -496,8 +496,8 @@
         "skin_type_9Ktnaa": {
           "type": "skin_type",
           "settings": {
-            "image": "shopify://shop_images/2_b880df5e-0ee8-44ca-bc25-f0caeb6428e3.png",
-            "title": "Oily",
+            "image": "shopify://shop_images/hand-drawn-cruelty-free-vegan-illustration_23-2148848373.avif",
+            "title": "Face Wash",
             "collection": "",
             "link": "",
             "open_new_tab": false
@@ -506,8 +506,8 @@
         "skin_type_xnUwjW": {
           "type": "skin_type",
           "settings": {
-            "image": "shopify://shop_images/3_0d16835c-1215-4bce-8b75-3173653cff1f.png",
-            "title": "Dry",
+            "image": "shopify://shop_images/istockphoto-1408516176-612x612.jpg",
+            "title": "Sun Screen",
             "collection": "",
             "link": "",
             "open_new_tab": false
@@ -516,8 +516,8 @@
         "skin_type_Y7VMLM": {
           "type": "skin_type",
           "settings": {
-            "image": "shopify://shop_images/5_66b7b97b-09e8-4031-a797-2ca889493c66.png",
-            "title": "Sensitive",
+            "image": "shopify://shop_images/77ac69cd96b014e6bad8cd3c06ceb8c1.jpg",
+            "title": "Soap",
             "collection": "",
             "link": "",
             "open_new_tab": false
@@ -526,8 +526,8 @@
         "skin_type_W4fxEq": {
           "type": "skin_type",
           "settings": {
-            "image": "shopify://shop_images/4_98805591-1304-4e97-91fd-d17764388f37.png",
-            "title": "Combination",
+            "image": "shopify://shop_images/hair-care-products-hair-spray-in-very-peri-color-illustration-in-doodle-style-vector.jpg",
+            "title": "Hair Spray",
             "collection": "",
             "link": "",
             "open_new_tab": false
@@ -543,7 +543,7 @@
       ],
       "name": "Shop by skin type",
       "settings": {
-        "heading": "𝙻𝚎𝚝'𝚜 𝙵𝚒𝚗𝚍 𝚈𝚘𝚞𝚛 𝚂𝚔𝚒𝚗 𝙼𝚊𝚝𝚌𝚑",
+        "heading": "SHOP BY CATAGORY",
         "heading_background": "#f1f1f1",
         "heading_color": "#000000",
         "heading_bar_height": 60,
