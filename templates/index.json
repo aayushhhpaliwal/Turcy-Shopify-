@@ -543,7 +543,7 @@
       ],
       "name": "Shop by skin type",
       "settings": {
-        "heading": "SHOP BY CATAGORY",
+        "heading": "── SHOP BY CATEGORY ──",
         "heading_background": "#f1f1f1",
         "heading_color": "#000000",
         "heading_bar_height": 60,
