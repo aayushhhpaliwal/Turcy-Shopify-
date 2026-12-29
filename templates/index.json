@@ -852,6 +852,7 @@
         "result_7EKf6h",
         "result_TEa4Yt"
       ],
+      "disabled": true,
       "name": "Before & after results",
       "settings": {
         "heading": "&nbsp;<strong>T H E &nbsp;B E A U T Y &nbsp;S H O W C A S E&nbsp;</strong>",
@@ -1174,10 +1175,10 @@
           "type": "shopify://apps/reelfy-videos/blocks/reelfy-section/4022ffb0-05c3-4ef3-a409-6df51f4b1b3f",
           "settings": {
             "gallery_id": 10027904,
-            "title": "Watch & Buy",
-            "subtitle": "",
-            "heading_size": "1",
-            "heading_align": "left",
+            "title": "<strong>T H E &nbsp;B E A U T Y &nbsp;S H O W C A S E </strong>&nbsp;",
+            "subtitle": "&nbsp;𝘌𝘹𝘱𝘦𝘳𝘪𝘦𝘯𝘤𝘦 𝘣𝘦𝘢𝘶𝘵𝘺 𝘵𝘩𝘳𝘰𝘶𝘨𝘩 𝘦𝘷𝘦𝘳𝘺 𝘥𝘦𝘵𝘢𝘪𝘭.&nbsp;",
+            "heading_size": "1.2",
+            "heading_align": "center",
             "heading_color": "",
             "desc_style": "subtitle",
             "desc_color": "",
@@ -1668,8 +1669,8 @@
             "air_allReviewsBlock_heading": "All reviews page",
             "air_allReviewsBlock_useSimpleSummary": false,
             "air_allReviewsBlock_maxReview": 20,
-            "air_allReviewsBlock_summaryBgColor": "#F8F8F8",
-            "air_allReviewsBlock_bgColor": "#FFFFFF",
+            "air_allReviewsBlock_summaryBgColor": "#f8f8f8",
+            "air_allReviewsBlock_bgColor": "#ffffff",
             "air_allReviewsBlock_onlyMedia": false,
             "air_allReviewsBlock_mediaFirst": false,
             "air_allReviewsBlock_onlyPositive": false,

@@ -205,11 +205,6 @@
         "disabled": false,
         "settings": {}
       },
-      "987408557691137581": {
-        "type": "shopify://apps/hoppy-bundles/blocks/bulk_offer_card/39b0734f-c894-4234-906e-b511bfd44522",
-        "disabled": false,
-        "settings": {}
-      },
       "7147999719060634790": {
         "type": "shopify://apps/gsc-countdown-timer/blocks/countdown-bar/58dc5b1b-43d2-4209-b1f3-52aff31643ed",
         "disabled": false,
@@ -217,6 +212,16 @@
       },
       "17932116065945454919": {
         "type": "shopify://apps/adt-facebook-pixels-ads/blocks/facebook-ads-pixels/4ad3004f-fa0b-4587-a4f1-4d8ce89e9fbb",
+        "disabled": false,
+        "settings": {}
+      },
+      "987408557691137581": {
+        "type": "shopify://apps/hoppy-bundles/blocks/bulk_offer_card/39b0734f-c894-4234-906e-b511bfd44522",
+        "disabled": true,
+        "settings": {}
+      },
+      "8023178096671368477": {
+        "type": "shopify://apps/smart-discounts/blocks/embed/019d1c1c-2c4b-704e-be88-ea7fd20c9afb",
         "disabled": false,
         "settings": {}
       }
