@@ -15,8 +15,8 @@
         "image_slide_UyNCYU": {
           "type": "image_slide",
           "settings": {
-            "image": "shopify://shop_images/premumuma.png",
-            "mob_image": "shopify://shop_images/premumuma.png",
+            "image": "{{ collection.metafields.custom.desktop_banner.value }}",
+            "mob_image": "{{ collection.metafields.custom.mobile_banner.value }}",
             "heading": "",
             "subheading": "",
             "button_label": "",
